@@ -1,0 +1,219 @@
+
+export default function PrivacyPolicy() {
+  const lastUpdated = "14 December 2026";
+
+  return (
+    <main className="min-h-screen bg-[var(--color-panel)] px-6 py-20 text-[var(--color-ink)] sm:px-10 sm:py-28">
+      <div className="mx-auto max-w-3xl">
+
+        {/* Navigation */}
+        <a
+          href="/portfolio/"
+          className="font-mono text-xs text-[var(--color-trust)] underline underline-offset-4 transition hover:opacity-70"
+        >
+          ← Back to portfolio
+        </a>
+
+        {/* Header */}
+        <header className="mt-16 border-b border-[var(--color-ink)]/15 pb-10">
+          <p className="mb-4 font-mono text-[10px] tracking-[0.18em] text-[var(--color-trust)] uppercase">
+            Legal / Privacy
+          </p>
+
+          <h1 className="font-[var(--font-display)] text-4xl font-semibold tracking-tight sm:text-6xl">
+            Privacy Policy
+            <span className="text-[var(--color-trust)]">.</span>
+          </h1>
+
+          <p className="mt-5 text-sm text-[var(--color-ink)]/55">
+            Last updated: {lastUpdated}
+          </p>
+        </header>
+
+        {/* Introduction */}
+        <div className="space-y-12 py-12 font-[var(--font-body)] text-sm leading-7 text-[var(--color-ink)]/75">
+
+          <section>
+            <h2 className="mb-3 font-[var(--font-display)] text-xl font-semibold text-[var(--color-ink)]">
+              01. Introduction
+            </h2>
+
+            <p>
+              Welcome to the personal portfolio of Fab Lashidi.
+              Your privacy matters. This policy explains what
+              information may be collected when you visit this
+              website, how it is used and the choices available
+              to you.
+            </p>
+
+            <p className="mt-3">
+              This website showcases software development
+              projects, technical work, research and professional
+              activities.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-3 font-[var(--font-display)] text-xl font-semibold text-[var(--color-ink)]">
+              02. Information We Collect
+            </h2>
+
+            <p>
+              When you voluntarily use the contact form, you may
+              provide the following information:
+            </p>
+
+            <ul className="mt-3 list-disc space-y-2 pl-6">
+              <li>Your name.</li>
+              <li>Your email address.</li>
+              <li>The message or enquiry you submit.</li>
+            </ul>
+
+            <p className="mt-3">
+              You are not required to submit the contact form
+              simply to browse this portfolio.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-3 font-[var(--font-display)] text-xl font-semibold text-[var(--color-ink)]">
+              03. How Your Information Is Used
+            </h2>
+
+            <p>
+              Information submitted through the contact form is
+              used to:
+            </p>
+
+            <ul className="mt-3 list-disc space-y-2 pl-6">
+              <li>Respond to enquiries and messages.</li>
+              <li>Discuss potential projects and collaborations.</li>
+              <li>Communicate about opportunities relevant to your enquiry.</li>
+            </ul>
+
+            <p className="mt-3">
+              Your submitted information is not intentionally
+              collected for advertising or sold to third parties.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-3 font-[var(--font-display)] text-xl font-semibold text-[var(--color-ink)]">
+              04. Third-Party Services
+            </h2>
+
+            <p>
+              The contact form uses FormSubmit to process and
+              deliver submitted messages to the portfolio owner's
+              email address.
+            </p>
+
+            <p className="mt-3">
+              FormSubmit may process information submitted through
+              the form in accordance with its own privacy practices.
+              Its services are subject to its own terms and policies.
+            </p>
+
+            <p className="mt-3">
+              You can review its website at{" "}
+              <a
+                href="https://formsubmit.co/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[var(--color-trust)] underline underline-offset-4"
+              >
+                formsubmit.co
+              </a>.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-3 font-[var(--font-display)] text-xl font-semibold text-[var(--color-ink)]">
+              05. Data Storage and Retention
+            </h2>
+
+            <p>
+              Contact submissions are delivered to the portfolio
+              owner's email account. Copies may remain in email
+              storage or in the systems used to process the
+              submission.
+            </p>
+
+            <p className="mt-3">
+              Information should be retained only for as long as
+              reasonably necessary to respond to enquiries,
+              maintain relevant communications or meet applicable
+              legal obligations.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-3 font-[var(--font-display)] text-xl font-semibold text-[var(--color-ink)]">
+              06. Your Privacy Choices
+            </h2>
+
+            <p>
+              You may choose not to use the contact form. You may
+              also contact the portfolio owner to request access
+              to, correction of or deletion of personal information
+              you have submitted, subject to applicable legal
+              requirements and any retention obligations.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-3 font-[var(--font-display)] text-xl font-semibold text-[var(--color-ink)]">
+              07. External Links
+            </h2>
+
+            <p>
+              This portfolio may contain links to external websites,
+              platforms and services. Those websites operate under
+              their own privacy policies and practices. We are not
+              responsible for their content or data-handling
+              practices.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-3 font-[var(--font-display)] text-xl font-semibold text-[var(--color-ink)]">
+              08. Policy Updates
+            </h2>
+
+            <p>
+              This policy may be updated as the website and its
+              services evolve. Any changes will be published on
+              this page with an updated revision date.
+            </p>
+          </section>
+
+          <section className="border-t border-[var(--color-ink)]/15 pt-8">
+            <h2 className="mb-3 font-[var(--font-display)] text-xl font-semibold text-[var(--color-ink)]">
+              09. Contact
+            </h2>
+
+            <p>
+              For privacy-related questions or requests, contact:
+            </p>
+
+            <a
+              href="mailto:fabulousdallen87@gmail.com"
+              className="mt-3 inline-block text-[var(--color-trust)] underline underline-offset-4"
+            >
+              fabulousdallen87@gmail.com
+            </a>
+          </section>
+
+        </div>
+
+        {/* Footer */}
+        <footer className="border-t border-[var(--color-ink)]/15 pt-6">
+          <p className="font-mono text-[10px] tracking-wider text-[var(--color-ink)]/40 uppercase">
+            © {new Date().getFullYear()} Fab Lashidi
+          </p>
+        </footer>
+
+      </div>
+    </main>
+  );
+}
