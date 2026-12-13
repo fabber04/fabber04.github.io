@@ -84,6 +84,17 @@ export default function ContactForm() {
         />
       </label>
 
+
+<p className="mt-4 text-xs leading-relaxed text-[var(--color-ink)]/60">
+  By submitting this form, you agree that your name,
+  email address and message may be processed to respond
+  to your enquiry. Your information is sent securely
+  through FormSubmit and is used only for communication
+  regarding your enquiry.
+  See our Privacy Policy for more information.
+</p>
+
+
       <div className="mt-7 flex flex-wrap items-center gap-x-4 gap-y-2">
         <button
           type="submit"
